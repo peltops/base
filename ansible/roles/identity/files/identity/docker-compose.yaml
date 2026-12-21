@@ -41,7 +41,7 @@ services:
       - ldap:/bitnami/openldap
 
   identity-keycloak:
-    image: peltops/pkeycloak:v0.4
+    image: peltops/pkeycloak:v0.5
     command: start --optimized
     container_name: identity-keycloak
     logging: *default-logging
